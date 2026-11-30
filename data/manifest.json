@@ -22,8 +22,8 @@
       "collected": 76
     },
     "新たな事業を行いたい": {
-      "open": 54,
-      "collected": 54
+      "open": 55,
+      "collected": 55
     },
     "エコ・SDGs活動支援がほしい": {
       "open": 45,
@@ -38,8 +38,8 @@
       "collected": 16
     },
     "販路拡大・海外展開をしたい": {
-      "open": 34,
-      "collected": 34
+      "open": 35,
+      "collected": 35
     },
     "イベント・事業運営支援がほしい": {
       "open": 21,
@@ -50,8 +50,8 @@
       "collected": 33
     },
     "資金繰りを改善したい": {
-      "open": 17,
-      "collected": 17
+      "open": 18,
+      "collected": 18
     },
     "安全・防災対策支援がほしい": {
       "open": 32,
@@ -78,17 +78,17 @@
       "collected": 6
     }
   },
-  "totalOpen": 189,
-  "collected": 189,
+  "totalOpen": 191,
+  "collected": 191,
   "pending": 0,
   "ids": [
     "a0WJ200000CDY9gMAH",
-    "a0WfQ000003wLYbUAM",
     "a0WfQ000003ZH5uUAG",
+    "a0WfQ000003wLYbUAM",
     "a0WJ200000CDdtHMAT",
     "a0WfQ000004BTqnUAG",
-    "a0WfQ000004MP0fUAG",
     "a0WJ200000CDYC7MAP",
+    "a0WfQ000004MP0fUAG",
     "a0WJ200000CDderMAD",
     "a0WJ200000CDZ04MAH",
     "a0WJ200000CDRArMAP",
@@ -99,14 +99,14 @@
     "a0WJ200000CDXFhMAP",
     "a0WJ200000CDdPBMA1",
     "a0WJ200000CDZ2OMAX",
-    "a0WJ200000CDWQuMAP",
     "a0WfQ000004CHdtUAG",
+    "a0WJ200000CDWQuMAP",
     "a0WfQ000003dVevUAE",
     "a0WJ200000CDYUlMAP",
     "a0WfQ000003MWE2UAO",
-    "a0WJ200000CDbHxMAL",
     "a0WJ200000CDYfxMAH",
     "a0WJ200000CDYfwMAH",
+    "a0WJ200000CDbHxMAL",
     "a0WJ200000CDY1fMAH",
     "a0WfQ000003l6UrUAI",
     "a0WJ200000CDXjzMAH",
@@ -119,8 +119,8 @@
     "a0WfQ000003CWvFUAW",
     "a0WJ200000CDY7KMAX",
     "a0WJ200000CDYUTMA5",
-    "a0WJ200000CDdtMMAT",
     "a0WJ200000CDYUVMA5",
+    "a0WJ200000CDdtMMAT",
     "a0WJ200000CDZDHMA5",
     "a0WJ200000CDYUWMA5",
     "a0WJ200000CDYUUMA5",
@@ -136,16 +136,16 @@
     "a0WJ200000CDeYeMAL",
     "a0WJ200000CDbpCMAT",
     "a0WJ200000CDY6GMAX",
-    "a0WfQ0000047HWTUA2",
     "a0WJ200000CDK76MAH",
+    "a0WfQ0000047HWTUA2",
     "a0WJ200000CDddUMAT",
     "a0WJ200000CDddVMAT",
     "a0WJ200000CDddbMAD",
     "a0WJ200000CDddaMAD",
     "a0WfQ000003rYGLUA2",
     "a0WJ200000CDXqMMAX",
-    "a0WJ200000CDQEJMA5",
     "a0WJ200000CDYCnMAP",
+    "a0WJ200000CDQEJMA5",
     "a0WJ200000CDY1VMAX",
     "a0WJ2000000qhOQMAY",
     "a0W5h00000GMgXBEA1",
@@ -171,6 +171,7 @@
     "a0WJ200000CDXK4MAP",
     "a0WJ200000CDYW6MAP",
     "a0WJ200000CDYW7MAP",
+    "a0WfQ000003xRGzUAM",
     "a0WJ200000CDYvQMAX",
     "a0WJ200000CDMQvMAP",
     "a0WJ200000CDa1RMAT",
@@ -235,6 +236,7 @@
     "a0WJ200000CDVn9MAH",
     "a0WJ200000CDYffMAH",
     "a0WJ200000CDYW1MAP",
+    "a0WJ200000CDdemMAD",
     "a0W2x000007CrSAEA0",
     "a0WJ200000CDYVzMAP",
     "a0WJ200000CDYW0MAP",
@@ -276,5 +278,5 @@
     "maxPerSearch": 100,
     "maxRequests": 1200
   },
-  "updatedAt": "2026-11-29T01:56:56.066Z"
+  "updatedAt": "2026-11-30T02:35:09.886Z"
 }
