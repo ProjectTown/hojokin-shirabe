@@ -18,71 +18,72 @@
   ],
   "perCategory": {
     "設備整備・IT導入をしたい": {
-      "open": 67,
-      "collected": 67
+      "open": 66,
+      "collected": 66
     },
     "新たな事業を行いたい": {
-      "open": 49,
-      "collected": 49
+      "open": 52,
+      "collected": 52
     },
     "エコ・SDGs活動支援がほしい": {
-      "open": 37,
-      "collected": 37
+      "open": 36,
+      "collected": 36
     },
     "まちづくり・地域振興支援がほしい": {
-      "open": 15,
-      "collected": 15
+      "open": 16,
+      "collected": 16
     },
     "研究開発・実証事業を行いたい": {
-      "open": 15,
-      "collected": 15
+      "open": 18,
+      "collected": 18
     },
     "販路拡大・海外展開をしたい": {
-      "open": 35,
-      "collected": 35
+      "open": 36,
+      "collected": 36
     },
     "イベント・事業運営支援がほしい": {
-      "open": 19,
-      "collected": 19
+      "open": 20,
+      "collected": 20
     },
     "雇用・職場環境を改善したい": {
-      "open": 31,
-      "collected": 31
-    },
-    "資金繰りを改善したい": {
-      "open": 21,
-      "collected": 21
-    },
-    "安全・防災対策支援がほしい": {
       "open": 32,
       "collected": 32
     },
+    "資金繰りを改善したい": {
+      "open": 22,
+      "collected": 22
+    },
+    "安全・防災対策支援がほしい": {
+      "open": 33,
+      "collected": 33
+    },
     "人材育成を行いたい": {
-      "open": 13,
-      "collected": 13
+      "open": 14,
+      "collected": 14
     },
     "災害（自然災害、感染症等）支援がほしい": {
-      "open": 11,
-      "collected": 11
+      "open": 12,
+      "collected": 12
     },
     "事業を引き継ぎたい": {
-      "open": 6,
-      "collected": 6
+      "open": 7,
+      "collected": 7
     },
     "スポーツ・文化支援がほしい": {
-      "open": 3,
-      "collected": 3
+      "open": 4,
+      "collected": 4
     },
     "教育・子育て・少子化支援がほしい": {
-      "open": 6,
-      "collected": 6
+      "open": 7,
+      "collected": 7
     }
   },
-  "totalOpen": 182,
-  "collected": 182,
+  "totalOpen": 183,
+  "collected": 183,
   "pending": 0,
   "ids": [
     "a0WJ200000CDYefMAH",
+    "a0WfQ000004PHPxUAO",
     "a0WJ200000CDY9gMAH",
     "a0WfQ000003ZH5uUAG",
     "a0WfQ000003wLYbUAM",
@@ -93,23 +94,23 @@
     "a0WJ200000CDRArMAP",
     "a0WJ200000CDHQZMA5",
     "a0WfQ000004BTqnUAG",
-    "a0WJ200000CDY6GMAX",
-    "a0WfQ000004OKWLUA4",
     "a0WJ200000CDXENMA5",
+    "a0WfQ000004OKWLUA4",
     "a0WJ200000CDXFhMAP",
     "a0WJ200000CDdPBMA1",
     "a0WfQ000004CHdtUAG",
+    "a0WJ200000CDY6GMAX",
     "a0WJ200000CDYUlMAP",
     "a0WJ200000CDZ2OMAX",
     "a0WfQ000003MWE2UAO",
     "a0WJ200000CDYfwMAH",
     "a0WJ200000CDY1fMAH",
     "a0WJ20000087jeOMAQ",
+    "a0WJ200000CDKBZMA5",
     "a0WfQ000003dVevUAE",
     "a0WJ200000CDXjzMAH",
     "a0WfQ000003l6UrUAI",
     "a0WJ200000CDVm7MAH",
-    "a0WJ200000CDKBZMA5",
     "a0W2x000007Cos5EAC",
     "a0WJ200000CDa1bMAD",
     "a0WfQ000003CWvFUAW",
@@ -138,31 +139,31 @@
     "a0WJ200000CDXqMMAX",
     "a0WJ200000CDYCnMAP",
     "a0WJ200000CDY1VMAX",
-    "a0WJ200000CDQEJMA5",
     "a0WJ2000000qhOQMAY",
     "a0W5h00000GMgXBEA1",
+    "a0WJ200000CDQEJMA5",
     "a0WJ200000CDZz6MAH",
     "a0WfQ000003lu8IUAQ",
     "a0WJ200000CDYimMAH",
     "a0WJ200000CDYq2MAH",
-    "a0WJ200000CDOsKMAX",
     "a0WJ200000CDYvRMAX",
-    "a0WJ200000CDXjyMAH",
-    "a0WJ200000CDXjxMAH",
+    "a0WJ200000CDOsKMAX",
+    "a0WfQ000003l0m2UAA",
+    "a0WfQ000003l4EXUAY",
+    "a0WfQ000004MnxRUAS",
+    "a0WfQ000004MkbNUAS",
     "a0WJ200000CDdMCMA1",
     "a0WJ200000CDY2TMAX",
     "a0WJ200000CDXmVMAX",
     "a0WfQ000003xRGzUAM",
+    "a0WfQ000004WLztUAG",
     "a0WJ200000CDXFgMAP",
     "a0WJ200000CDXFiMAP",
     "a0WJ200000CDXFfMAP",
     "a0WJ200000CDYW5MAP",
-    "a0WfQ000003znYLUAY",
     "a0WJ200000CDXK4MAP",
     "a0WJ200000CDYW6MAP",
-    "a0WfQ000003zgNCUAY",
     "a0WJ200000CDYW7MAP",
-    "a0WfQ000004WLztUAG",
     "a0WJ200000CDMQvMAP",
     "a0WJ200000CDa1RMAT",
     "a0WJ200000CDdL9MAL",
@@ -193,10 +194,10 @@
     "a0WJ200000CDYW3MAP",
     "a0WJ200000CDYW2MAP",
     "a0WJ200000CDXk8MAH",
+    "a0WfQ000003kEuHUAU",
     "a0WJ200000CDY1kMAH",
     "a0WJ200000CDYW4MAP",
     "a0WJ200000CDdm6MAD",
-    "a0WfQ000003kEuHUAU",
     "a0WJ200000CDY5VMAX",
     "a0W2x000007CStEEAW",
     "a0WJ200000CDdicMAD",
@@ -244,8 +245,8 @@
     "a0WJ200000CDYvnMAH",
     "a0WJ200000CDYviMAH",
     "a0WJ200000CDYumMAH",
-    "a0WJ200000CDYuhMAH",
     "a0WJ200000CDYucMAH",
+    "a0WJ200000CDYuhMAH",
     "a0WJ200000CDYuSMAX",
     "a0WJ200000CDYuIMAX",
     "a0WJ200000CDY96MAH",
@@ -269,5 +270,5 @@
     "maxPerSearch": 100,
     "maxRequests": 1200
   },
-  "updatedAt": "2026-12-10T09:19:57.874Z"
+  "updatedAt": "2026-12-11T10:50:19.390Z"
 }
