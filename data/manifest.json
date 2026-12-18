@@ -22,8 +22,8 @@
       "collected": 68
     },
     "新たな事業を行いたい": {
-      "open": 55,
-      "collected": 55
+      "open": 54,
+      "collected": 54
     },
     "エコ・SDGs活動支援がほしい": {
       "open": 33,
@@ -34,8 +34,8 @@
       "collected": 15
     },
     "研究開発・実証事業を行いたい": {
-      "open": 18,
-      "collected": 18
+      "open": 16,
+      "collected": 16
     },
     "販路拡大・海外展開をしたい": {
       "open": 35,
@@ -78,26 +78,26 @@
       "collected": 6
     }
   },
-  "totalOpen": 184,
-  "collected": 184,
+  "totalOpen": 183,
+  "collected": 183,
   "pending": 0,
   "ids": [
     "a0WJ200000CDYefMAH",
-    "a0WfQ000004PHPxUAO",
     "a0WJ200000CDYiwMAH",
     "a0WJ200000CDYjRMAX",
-    "a0WJ200000CDY9gMAH",
     "a0WJ200000CDYkCMAX",
+    "a0WfQ000004PHPxUAO",
     "a0WJ200000CDYkHMAX",
-    "a0WJ200000CDYC7MAP",
+    "a0WJ200000CDY9gMAH",
     "a0WJ200000CDYk0MAH",
+    "a0WJ200000CDYC7MAP",
     "a0WfQ000003ZH5uUAG",
     "a0WfQ000003wLYbUAM",
     "a0WJ200000CDdtHMAT",
-    "a0WJ200000CDderMAD",
     "a0WJ200000CDbHxMAL",
-    "a0WJ200000CDHQZMA5",
+    "a0WJ200000CDderMAD",
     "a0WJ200000CDRArMAP",
+    "a0WJ200000CDHQZMA5",
     "a0WJ200000CDXENMA5",
     "a0WJ200000CDXFhMAP",
     "a0WJ200000CDdPBMA1",
@@ -106,14 +106,14 @@
     "a0WJ200000CDYUlMAP",
     "a0WJ200000CDYfwMAH",
     "a0WJ200000CDZ2OMAX",
-    "a0WfQ000004OKWLUA4",
     "a0WJ200000CDY1fMAH",
     "a0WfQ000003MWE2UAO",
+    "a0WfQ000004OKWLUA4",
     "a0WJ200000CDXjzMAH",
     "a0WJ200000CDKBZMA5",
     "a0WJ20000087jeOMAQ",
-    "a0WJ200000CDY6GMAX",
     "a0WfQ000003l6UrUAI",
+    "a0WJ200000CDY6GMAX",
     "a0WJ200000CDVm7MAH",
     "a0W2x000007Cos5EAC",
     "a0WJ200000CDa1bMAD",
@@ -150,10 +150,9 @@
     "a0WJ200000CDYimMAH",
     "a0WJ200000CDYq2MAH",
     "a0WJ200000CDYvRMAX",
-    "a0WfQ000003l0m2UAA",
     "a0WfQ000004PoIfUAK",
-    "a0WfQ000003l4EXUAY",
     "a0WfQ000004MnxRUAS",
+    "a0WfQ000004SNKLUA4",
     "a0WJ200000CDdMCMA1",
     "a0WfQ000004MkbNUAS",
     "a0WJ200000CDY2TMAX",
@@ -163,8 +162,8 @@
     "a0WJ200000CDYW5MAP",
     "a0WJ200000CDXK4MAP",
     "a0WJ200000CDYW6MAP",
-    "a0WfQ000003xRGzUAM",
     "a0WJ200000CDYW7MAP",
+    "a0WfQ000003xRGzUAM",
     "a0WfQ000004WLztUAG",
     "a0WJ200000CDMQvMAP",
     "a0WJ200000CDa1RMAT",
@@ -271,5 +270,5 @@
     "maxPerSearch": 100,
     "maxRequests": 1200
   },
-  "updatedAt": "2026-12-17T01:44:46.955Z"
+  "updatedAt": "2026-12-18T00:21:22.310Z"
 }
