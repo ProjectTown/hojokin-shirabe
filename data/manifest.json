@@ -18,20 +18,20 @@
   ],
   "perCategory": {
     "設備整備・IT導入をしたい": {
-      "open": 65,
-      "collected": 65
+      "open": 69,
+      "collected": 69
     },
     "新たな事業を行いたい": {
-      "open": 52,
-      "collected": 52
+      "open": 53,
+      "collected": 53
     },
     "エコ・SDGs活動支援がほしい": {
-      "open": 32,
-      "collected": 32
+      "open": 35,
+      "collected": 35
     },
     "まちづくり・地域振興支援がほしい": {
-      "open": 14,
-      "collected": 14
+      "open": 15,
+      "collected": 15
     },
     "研究開発・実証事業を行いたい": {
       "open": 15,
@@ -46,8 +46,8 @@
       "collected": 18
     },
     "雇用・職場環境を改善したい": {
-      "open": 29,
-      "collected": 29
+      "open": 30,
+      "collected": 30
     },
     "資金繰りを改善したい": {
       "open": 20,
@@ -78,8 +78,8 @@
       "collected": 5
     }
   },
-  "totalOpen": 178,
-  "collected": 178,
+  "totalOpen": 182,
+  "collected": 182,
   "pending": 0,
   "ids": [
     "a0WJ200000CDYefMAH",
@@ -90,6 +90,7 @@
     "a0WJ200000CDYkCMAX",
     "a0WJ200000CDYk0MAH",
     "a0WJ200000CDYkHMAX",
+    "a0WfQ000004BTqnUAG",
     "a0WfQ000003ZH5uUAG",
     "a0WJ200000CDdtHMAT",
     "a0WJ200000CDbHxMAL",
@@ -101,12 +102,12 @@
     "a0WfQ000004CHdtUAG",
     "a0WJ200000CDdPBMA1",
     "a0WJ200000CDYUlMAP",
-    "a0WfQ000004OKWLUA4",
     "a0WJ200000CDYfwMAH",
+    "a0WfQ000004OKWLUA4",
     "a0WJ200000CDY1fMAH",
     "a0WJ200000CDZ2OMAX",
-    "a0WfQ000003MWE2UAO",
     "a0WJ200000CDXjzMAH",
+    "a0WfQ000003MWE2UAO",
     "a0WJ200000CDKBZMA5",
     "a0WJ20000087jeOMAQ",
     "a0WfQ000003l6UrUAI",
@@ -129,8 +130,8 @@
     "a0WJ200000CDeTAMA1",
     "a0WJ200000CDbPLMA1",
     "a0W5h00000UbU66EAF",
-    "a0W5h00000UaiqSEAR",
     "a0WJ200000CDbpCMAT",
+    "a0W5h00000UaiqSEAR",
     "a0WJ200000CDK76MAH",
     "a0WJ200000CDddUMAT",
     "a0WfQ0000047HWTUA2",
@@ -147,6 +148,9 @@
     "a0WJ200000CDYq2MAH",
     "a0WJ200000CDYimMAH",
     "a0WJ200000CDYvRMAX",
+    "a0WJ200000CDXjyMAH",
+    "a0WJ200000CDXjxMAH",
+    "a0WJ200000CDZz2MAH",
     "a0WfQ000004PoIfUAK",
     "a0WfQ000004MnxRUAS",
     "a0WfQ000004SNKLUA4",
@@ -265,5 +269,5 @@
     "maxPerSearch": 100,
     "maxRequests": 1200
   },
-  "updatedAt": "2026-12-19T23:48:13.369Z"
+  "updatedAt": "2026-12-21T00:19:33.334Z"
 }
